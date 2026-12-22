@@ -9,6 +9,7 @@ My DSA learning journey with Striver A2Z
 | [0026-remove-duplicates-from-sorted-array](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0217-contains-duplicate](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0217-contains-duplicate) |
 ## Two Pointers
 |  |
 | ------- |
@@ -23,4 +24,9 @@ My DSA learning journey with Striver A2Z
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0217-contains-duplicate) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
