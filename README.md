@@ -9,6 +9,7 @@ My DSA learning journey with Striver A2Z
 | [0026-remove-duplicates-from-sorted-array](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0217-contains-duplicate) |
 | [0977-squares-of-a-sorted-array](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0977-squares-of-a-sorted-array) |
 ## Two Pointers
@@ -26,10 +27,24 @@ My DSA learning journey with Striver A2Z
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0217-contains-duplicate) |
 | [0977-squares-of-a-sorted-array](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0217-contains-duplicate) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
