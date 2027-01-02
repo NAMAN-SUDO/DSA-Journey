@@ -7,6 +7,7 @@ My DSA learning journey with Striver A2Z
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0053-maximum-subarray](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0169-majority-element) |
@@ -38,6 +39,7 @@ My DSA learning journey with Striver A2Z
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0169-majority-element) |
 ## Counting
 |  |
@@ -47,4 +49,8 @@ My DSA learning journey with Striver A2Z
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0169-majority-element) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/NAMAN-SUDO/DSA-Journey/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
